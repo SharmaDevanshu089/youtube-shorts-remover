@@ -1,0 +1,23 @@
+# Downloaded tools, APKs, and signing keys (never commit APKs or keystores!)
+workspace/
+*.apk
+*.apkm
+*.xapk
+*.rvp
+*.jar
+*.keystore
+*-temporary-files/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
